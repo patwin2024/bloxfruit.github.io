@@ -1,0 +1,104 @@
+.main-title{
+    background-color: black;
+    color: aliceblue;
+    font-size: 50px;
+    text-align: center;
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 800;
+}
+
+.main-pic{
+    width: 50%;
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+    border:solid red 10px;
+ border-radius: 10px;
+}
+.main-table{
+    background-color: aqua;
+    width: 90%;
+    margin: auto;
+    margin-top: 30px;
+    text-align: center;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif ;
+}
+.main-table td{
+    width: 33%;
+    padding: 30px;
+}
+
+#title-row{
+    background-color: rgb(76, 0, 255);
+    color: black;
+}
+
+iframe{
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+}
+
+nav{
+    background-color: aqua;
+}
+.navbar-toggler {
+    background-color: goldenrod;
+}
+.fade-in{
+    background-color: bisque;
+    font-size:36px;
+    text-align: center;
+    font-family: cursive;
+    padding: 30px;
+    color: aquamarine;
+    opacity:0;
+    animation: fade-in-anim 5s ease-in-out;
+    animation-iteration-count: infinite;
+    height: 100px;
+}
+
+@keyframes fade-in-anim {
+    from {
+        opacity:0;
+        font-size:0px;
+    }
+
+    to {
+        opacity:1;
+        font-size:30px;
+    }
+}
+.color-changing{
+    background-color: black;
+    font-size: 36px;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 30px;
+    animation: color-anim 0.5s infinite;
+}
+
+@keyframes color-anim{
+    0%{color:red;}
+    15%{color: orange;}
+    29%{color: yellow;}
+    44%{color: green;}
+    59%{color: blue;}
+    80%{color: indigo;}
+    100%{color: violet;}
+}
+.glide-x img{
+    width: 30%;
+    animation: glide-anim 10s ease-in-out infinite;
+}
+@keyframes glide-anim {
+    from{
+        transform: translateX(-100%);
+    }
+
+    to{
+        transform: translateX(230%);
+    }
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+    <title>quiz</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Your custom styles -->
+    <link rel="stylesheet" href="quiz.css">
+
+    <!-- Dot background styles -->
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100%;
+            background-image: linear-gradient(135deg, #00076f, #44008b, #9f45b0, #e54ed0, #ffe4f2);
+            background-size: 100% 100%;
+            position: relative;
+        }
+
+        .dot-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .dot {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background-color: white;
+            border-radius: 50%;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <a class="navbar-brand" href="index.html"> HOME 🇸🇬</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="https://scratch.mit.edu/">scratch</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.roblox.com/">roblox.com</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.crazygames.com/">crazy games</a></li>
+                <li class="nav-item"><a class="nav-link" href="animation.html">animation</a></li>
+                <li class="nav-item"><a class="nav-link" href="quiz.html">quiz</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Quiz title -->
+    <div class="quiz-title">
+        Hall of quizs
+    </div>
+
+    <!-- Quiz container -->
+    <div class="quiz-container">
+        <!-- Progress bar -->
+        <div class="progress-bar-bg">
+            <div class="progress-bar-bg-fill" id="progress-fill"></div>
+        </div>
+
+        <!-- Question label -->
+        <div class="questions" id="questions">
+            how OG are you.click start to begin pick your difficulty.
+        </div>
+
+        <!-- Dropdown menu -->
+        <select class="drop_down" id="drop-down">
+            <option value="1">grow a garden quiz</option>
+            <option value="2">GK quiz</option>
+            <option value="3">rubix cube</option>
+        </select>
+        
+        <!--option buttons-->
+        <div class="options-container" id="options-container"></div>
+
+        <!--score-->
+         <div class="score-label" id="score-label">
+            N.A.
+        </div>
+
+        <div class="feedback-label" id="feedback-label">
+            N.A.
+        </div>
+      
+
+        <!-- Start button -->
+        <button class="start_btn" id="start-btn"> START </button>
+    </div>
+    
+    <div class="timer">
+        <span id="timer-label">15</span>
+    </div>
+
+    <select class="bgm-dropdown" id="bgm-dropdown">
+        <option value="">--choose A soundtrack--</option>
+        <option value="blue.mp3">my fav song(blue) </option>
+        <option value="sunflower.mp3">sunflower</option>\
+        <option value="earth.mp3">earth</option>
+        <option value="happy.mp3">happy happy happy cat song</option>
+         <option value="beautiful.mp3">that's what makes you beautiful</option>
+    </select>
+
+    <!-- Dots background container -->
+    <div class="dot-container"></div>
+
+
+    
+    <button class="music-btn" id="music-btn">🔇Music Off</button>
+
+    <script src="quizoptions.js"></script>
+
+</body>
+</html>
